@@ -39,6 +39,7 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 ### Open Source Agent Tools
 - [deja-vu](https://github.com/vshulcz/deja-vu): Local memory layer that searches coding-agent session logs and exposes cross-session recall over MCP.
 - [Gortex](https://github.com/zzet/gortex): Code-intelligence engine that indexes repositories into a graph and exposes focused context to AI agents via CLI, MCP server, and API.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Open 15-language evidence-based health reference directory (CC BY 4.0) with 5 installable `SKILL.md` clinical/nutrition agent skills, a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools covering 37 calculators), OpenAPI 3.1 REST endpoints, and 41 free browser-private clinical calculators.
 - [LeanCTX](https://github.com/yvgude/lean-ctx): Local Rust context layer for AI agents that gates visible files, remembers useful context, audits changes, and cuts token load.
 - [llmtrim](https://github.com/fkiene/llmtrim): Self-hosted Rust tool that compresses LLM prompts, tool outputs, and replies behind a local proxy, MCP server, CLI, or library, quality-gated to cut token load without losing answers.
 - [open-slide](https://github.com/1weiho/open-slide): Agent-first slide framework to generate and iterate decks with AI workflows.
