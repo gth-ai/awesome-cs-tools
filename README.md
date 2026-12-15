@@ -37,6 +37,7 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 - [chandra](https://github.com/datalab-to/chandra): OCR model for complex tables, forms, and handwriting — handles documents that break traditional OCR.
 
 ### Open Source Agent Tools
+- [agent-qa](https://vostride.com): vostride's natural-language QA agent for web, Android and iOS apps, with memidex persistent memory, validated self-improvement, CLI/MCP workflows, and reviewable evidence. [Source](https://github.com/vostride/agent-qa) under FSL-1.1-ALv2; free CLI with separate model-provider costs.
 - [deja-vu](https://github.com/vshulcz/deja-vu): Local memory layer that searches coding-agent session logs and exposes cross-session recall over MCP.
 - [Gortex](https://github.com/zzet/gortex): Code-intelligence engine that indexes repositories into a graph and exposes focused context to AI agents via CLI, MCP server, and API.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Open 15-language evidence-based health reference directory (CC BY 4.0) with 5 installable `SKILL.md` clinical/nutrition agent skills, a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools covering 37 calculators), OpenAPI 3.1 REST endpoints, and 41 free browser-private clinical calculators.
