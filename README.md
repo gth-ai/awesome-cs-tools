@@ -37,8 +37,10 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 - [chandra](https://github.com/datalab-to/chandra): OCR model for complex tables, forms, and handwriting — handles documents that break traditional OCR.
 
 ### Open Source Agent Tools
+- [agent-qa](https://vostride.com): vostride's natural-language QA agent for web, Android and iOS apps, with memidex persistent memory, validated self-improvement, CLI/MCP workflows, and reviewable evidence. [Source](https://github.com/vostride/agent-qa) under FSL-1.1-ALv2; free CLI with separate model-provider costs.
 - [deja-vu](https://github.com/vshulcz/deja-vu): Local memory layer that searches coding-agent session logs and exposes cross-session recall over MCP.
 - [Gortex](https://github.com/zzet/gortex): Code-intelligence engine that indexes repositories into a graph and exposes focused context to AI agents via CLI, MCP server, and API.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Open 15-language evidence-based health reference directory (CC BY 4.0) with 5 installable `SKILL.md` clinical/nutrition agent skills, a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools covering 37 calculators), OpenAPI 3.1 REST endpoints, and 41 free browser-private clinical calculators.
 - [LeanCTX](https://github.com/yvgude/lean-ctx): Local Rust context layer for AI agents that gates visible files, remembers useful context, audits changes, and cuts token load.
 - [llmtrim](https://github.com/fkiene/llmtrim): Self-hosted Rust tool that compresses LLM prompts, tool outputs, and replies behind a local proxy, MCP server, CLI, or library, quality-gated to cut token load without losing answers.
 - [open-slide](https://github.com/1weiho/open-slide): Agent-first slide framework to generate and iterate decks with AI workflows.
@@ -112,7 +114,9 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 - [openhuman](https://github.com/tinyhumansai/openhuman): Personal AI superintelligence by Tiny Humans AI. Private, on-device, extremely active (2,180 commits, 24.6K⭐). Combines agent orchestration, tool use, and multi-provider support in a self-hostable package.
 
 - [Orkas](https://github.com/Orkas-AI/Orkas): Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
-- [youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills): MIT agent skill for Claude Code, Codex, Cursor and OpenClaw that fetches YouTube transcripts with optional timestamps and searches videos and channels, via the GetYouTubeTranscript API.
+- [Orbi](https://github.com/orbi-build/orbi): Open-source agent that takes a labeled GitHub issue to a reviewed, merged pull request and a tagged release; also runs ops tickets (AGPL-3.0, Python).
+
+- [YYLO](https://github.com/yylo-dev/yylo): Terminal-native orchestrator for AI coding agents — Kanban, task worktrees, and typed merge flows across agent sessions.
 
 ### Free Alternative App to ChatGPT:
 - [Chat-SUTRA](https://chat.two.ai/): A low-cost language model designed to master over 30 languages, including underserved South Asian languages such as Gujarati, Marathi, Tamil and Telugu.
@@ -253,6 +257,7 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 - [LangAlpha](https://github.com/ginlix-ai/langalpha): Claude Code for Finance — AI coding agent purpose-built for quantitative finance workflows, Wall Street use cases, and financial data analysis.
 - [AionUi](https://github.com/iOfficeAI/AionUi): Free, open-source multi-AI agent desktop app — cross-platform cowork environment for Gemini CLI, Claude Code, Codex, Goose, and more with built-in file management and preview panels.
 - [GitHub Agentic Workflows (gh-aw)](https://github.com/github/gh-aw): CLI toolkit for running agentic workflows integrated with GitHub development lifecycle.
+- [NextReset](https://github.com/suringr/nextreset): Open-source Codex companion web resource for reset-history observations, official AI-service incident references, and a browser-local personal countdown.
 - [OpenAI Skills Catalog (Codex Skills)](https://github.com/openai/skills): Reusable skills catalog for coding agents, with practical patterns for tool-enabled coding workflows.
 - [Awesome Dev Tools](https://github.com/markodenic/web-development-resources): Awesome project about Web Development resources.
 - [OpenDevin](https://github.com/OpenDevin/OpenDevin):A platform for autonomous software engineers, powered by AI and LLMs. OpenDevin agents collaborate with human developers to write code, fix bugs, and ship features.
