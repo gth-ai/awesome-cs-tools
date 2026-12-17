@@ -136,6 +136,7 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 
 ### Image Generation
 - [FLUX](https://blackforestlabs.ai/#get-flux): offering state-of-the-art performance image generation with top of the line prompt following, visual quality, image detail and output diversity.
+- [Magic Hour](https://magichour.ai/products/ai-image-generator): Browser-based AI image generator and editor for text-to-image generation, prompt-based photo editing, and style transfer, plus video and audio tools with a free tier (no sign-up required) and API/SDKs for developers.
 
   
 ### Free Courses and Resources
