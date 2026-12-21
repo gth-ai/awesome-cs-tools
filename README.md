@@ -270,6 +270,7 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 - [Windmill](https://github.com/windmill-labs/windmill): Open-source developer platform that converts scripts into UIs, APIs, and cron jobs.
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands): Open-source software engineering agent for autonomous coding tasks on real repositories.
 - [LiteLLM](https://github.com/BerriAI/litellm): Unified gateway/SDK to route across many LLM providers with fallback, budgets, and observability.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel): MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - [Aider](https://github.com/Aider-AI/aider): AI pair programming in your terminal. Edit code across entire repos with multi-model support, auto git commits, and works with dozens of languages.
 - [Crush](https://github.com/charmbracelet/crush): Glamorous terminal-based AI coding agent by Charmbracelet. Multi-model, LSP-enhanced, session-based, MCP-extensible. Built on the Charm ecosystem (successor to OpenCode).
 - [Plandex](https://github.com/plandex-ai/plandex): AI coding engine in your terminal for complex, multi-file tasks. Manages large changes in parallel with a review system before applying.
