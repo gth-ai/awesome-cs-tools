@@ -44,6 +44,7 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 - [LeanCTX](https://github.com/yvgude/lean-ctx): Local Rust context layer for AI agents that gates visible files, remembers useful context, audits changes, and cuts token load.
 - [llmtrim](https://github.com/fkiene/llmtrim): Self-hosted Rust tool that compresses LLM prompts, tool outputs, and replies behind a local proxy, MCP server, CLI, or library, quality-gated to cut token load without losing answers.
 - [open-slide](https://github.com/1weiho/open-slide): Agent-first slide framework to generate and iterate decks with AI workflows.
+- [Tripo 3D MCP](https://github.com/AceDataCloud/TripoMCP): Python connector that lets an agent generate a textured 3D asset, check riggability, and track an export to GLTF or FBX through a metered API. MIT.
 - [Understand-Anything](https://github.com/Lum1104/Understand-Anything): Turn any codebase into an interactive, queryable knowledge graph for AI agents. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI. 30.2K⭐, 539 commits.
 - [cocoindex](https://github.com/cocoindex-io/cocoindex): Incremental engine for long-horizon agents with change data capture and real-time indexing, keeping agent context fresh across sessions (Apache-2.0, Python/Rust).
 - [agentic-inbox](https://github.com/cloudflare/agentic-inbox): Cloudflare’s open-source framework for autonomous email workflows — triage, route, and execute actions from inbox signals with agentic logic.
