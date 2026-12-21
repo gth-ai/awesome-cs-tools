@@ -117,6 +117,7 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 - [Orbi](https://github.com/orbi-build/orbi): Open-source agent that takes a labeled GitHub issue to a reviewed, merged pull request and a tagged release; also runs ops tickets (AGPL-3.0, Python).
 
 - [YYLO](https://github.com/yylo-dev/yylo): Terminal-native orchestrator for AI coding agents — Kanban, task worktrees, and typed merge flows across agent sessions.
+- [A7s Builder](https://github.com/A7s-AI/a7s-builder): Wish-driven, agent-native full-stack AI product starter (MIT) on TanStack Start and Cloudflare Workers/D1/R2 using the official `cf` CLI (no Wrangler), with built-in Stripe/Dodo/Waffo billing, 8 locales, a `START.md` guide for coding agents (Codex, Claude Code, Orca, Antigravity), and optional A7s Analytics (A7s.ai) integration.
 
 ### Free Alternative App to ChatGPT:
 - [Chat-SUTRA](https://chat.two.ai/): A low-cost language model designed to master over 30 languages, including underserved South Asian languages such as Gujarati, Marathi, Tamil and Telugu.
