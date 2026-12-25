@@ -118,7 +118,8 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 
 - [YYLO](https://github.com/yylo-dev/yylo): Terminal-native orchestrator for AI coding agents — Kanban, task worktrees, and typed merge flows across agent sessions.
 
-### Free Alternative App to ChatGPT:
+### Free Alternative App to ChatGPT
+- [Seb AI](https://sebaioffical.lovable.app): Free AI chat assistant by Seb AI Inc with free S-series models, image generation and an API — no sign-up needed.:
 - [Chat-SUTRA](https://chat.two.ai/): A low-cost language model designed to master over 30 languages, including underserved South Asian languages such as Gujarati, Marathi, Tamil and Telugu.
 - [HuggingFaceChat](https://huggingface.co/chat/assistants): Free alternative to GPTs of ChatGPT.
 - [Gemini](https://gemini.google.com/app): Google AI ChatBot.
