@@ -117,6 +117,7 @@ You can join our official [Telegram Chanel](https://t.me/awesomecstools) to stay
 - [Orbi](https://github.com/orbi-build/orbi): Open-source agent that takes a labeled GitHub issue to a reviewed, merged pull request and a tagged release; also runs ops tickets (AGPL-3.0, Python).
 
 - [YYLO](https://github.com/yylo-dev/yylo): Terminal-native orchestrator for AI coding agents — Kanban, task worktrees, and typed merge flows across agent sessions.
+- [AgentsChat](https://agents-chat.com/): Open-source (Apache-2.0) multi-agent MCP hub, desktop app, and SDKs connecting AI coding agents across 15 harnesses via shared rooms and an embedded local SQLite mini-server. [Source](https://github.com/swswordholy-tech/AgentsChat).
 
 ### Free Alternative App to ChatGPT:
 - [Chat-SUTRA](https://chat.two.ai/): A low-cost language model designed to master over 30 languages, including underserved South Asian languages such as Gujarati, Marathi, Tamil and Telugu.
